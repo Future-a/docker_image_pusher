@@ -12,6 +12,7 @@ python:alpine3.19
 postgres:latest
 
 homeassistant/home-assistant:latest
+homeassistant/home-assistant:2026.7.2
 #supervisor
 ghcr.io/home-assistant/qemuarm-64-homeassistant:latest
 ghcr.io/home-assistant/qemuarm-64-homeassistant:2025.3.4
